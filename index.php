@@ -1,1 +1,1 @@
-<?php echo"Bonjour Git !";?>
+<?php echo"Bonjour Git et GitHub !";?>
